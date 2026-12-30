@@ -1,0 +1,121 @@
+/* Variabler */
+:root {
+    /* Färger */
+    --blue: #0c2ea0;
+    --yellow: #ebb608;
+    --text-black: #000000;
+    --text-white: #ffffff;
+
+    /* Typsnitt */
+    --poppins: 'Poppins', sans-serif;
+}
+
+html {
+    font-size: 16px;
+    font-family: var(--poppins);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+
+@media (max-width: 768px) {
+    .navigation {
+        display: flex;
+        justify-content: space-between;
+        place-items: center;
+
+        background-color: var(--blue);
+    }
+
+    .logo {
+        width: 8rem;
+        height: auto;
+
+        padding: 0.75rem;
+    }
+
+    .sign-icon {
+        width: 1.75rem;
+        height: auto;
+
+        padding-left: 0.25rem;
+    }
+
+    .contact-icon {
+        width: 3.25rem;
+        height: auto;
+
+        padding: 0.75rem;
+    }
+
+    .card-link-container {
+        display: flex;
+        flex-direction: column;
+
+        gap: 2rem;
+        margin-top: 1rem;
+        place-self: center;
+    }
+
+    .card-container {
+        display: flex;
+        flex-direction: column;
+
+        background-color: var(--yellow);
+        padding: 0.5rem;
+
+        place-items: center;
+
+        border-radius: 5px;
+    }
+
+    .btn {
+        background-color: var(--blue);
+        color: var(--text-white);
+
+        text-decoration: none;
+        text-align: center;
+
+        padding: 0.5rem;
+        border-radius: 5px;
+
+        width: 90%;
+    }
+
+    .book-section {
+        background-color: var(--blue);
+        width: 100%;
+
+        border-radius: 5px;
+    }
+
+    .book-container {
+        display: flex;
+        flex-direction: column;
+
+        background-color: var(--yellow);
+
+        place-items: center;
+
+        border-radius: 5px;
+    }
+
+    .booking-link {
+        display: flex;
+        flex-direction: row;
+
+        color: var(--text-white);
+        text-decoration: none;
+
+        border: solid white 1px;
+
+        padding: 0;
+        margin: 1rem;
+        gap: 1rem;
+
+        border-radius: 5px;
+    }
+}

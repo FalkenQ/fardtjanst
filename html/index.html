@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="sv">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,14 +10,60 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
 
     <!-- CSS -->
-     <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/style.css">
 </head>
-    <nav class="navigation">
-        <a href="index.html" class="home">
-            <img src="../assets/logo.png" alt="Enköpings kommuns logotyp" class="logo">
-        </a>
-    </nav>
+
 <body>
-    
+    <header>
+        <nav class="navigation">
+            <a href="index.html" class="home">
+                <img src="../assets/logo.png" alt="Enköpings kommuns logotyp" class="logo">
+            </a>
+            <a href="contact.html" class="contact-link">
+                <img src="../assets/kontakt.svg" class="contact-icon">
+            </a>
+        </nav>
+    </header>
+    <main>
+        <section class="card-link-container">
+            <div id="accessibility-statment" class="card-container">
+                <p class="card-text">
+                    Tillgänglighetsredogörelsen
+                </p>
+                <a href="tillganglighet" class="btn">
+                    Gå vidare
+                </a>
+            </div>
+            <div id="cancel" class="card-container">
+                <p class="card-text">
+                    Avboka en resa
+                </p>
+                <a href="avboka.html" class="btn">
+                    Avboka resa
+                </a>
+            </div>
+            <div id="update-container" class="card-container">
+                <p class="card-text">
+                    Uppdatera en resa
+                </p>
+                <a href="update.html" class="btn">
+                    Ändra resa
+                </a>
+            </div>
+            <div id="booking-container" class="book-container">
+                <p class="book-text">
+                    Vart vill du resa?
+                </p>
+                <div class="book-section">
+                    <a href="boka.html" class="booking-link">
+                        <img src="../assets/kylt.svg" class="sign-icon" alt="Kylt ikon">
+                        <p class="departure-text">Sök avgångar</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
 </body>
+
 </html>
