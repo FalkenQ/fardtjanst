@@ -16,8 +16,15 @@ html {
 }
 
 body {
+    height: 100dvh;
+
     margin: 0;
     padding: 0;
+}
+
+#highlighted-text {
+    color: var(--text-black);
+    text-decoration: none;
 }
 
 
@@ -55,9 +62,11 @@ body {
         display: flex;
         flex-direction: column;
 
+        width: 70%;
+        max-width: 20rem;
+
         gap: 2rem;
-        margin-top: 1rem;
-        place-self: center;
+        margin: 1rem auto;
     }
 
     .card-container {
@@ -117,5 +126,48 @@ body {
         gap: 1rem;
 
         border-radius: 5px;
+    }
+
+    .footer-nav {
+        background-color: var(--blue);
+
+        width: 100%;
+        bottom: 0;
+
+        position: fixed;
+    }
+
+    .footer {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+
+        padding: 0.5rem 2.5rem;
+    }
+
+    .footer a {
+        display: flex;
+        flex-direction: column;
+
+        align-items: center;
+        justify-content: center;
+
+        margin: 0;
+    }
+
+    .foot-icon {
+        width: 2rem;
+        height: auto;
+
+        margin-top: 0.25rem;
+    }
+
+    .foot-text {
+        color: var(--text-white);
+        font-size: 0.85rem;
+        text-decoration: none;
+        text-align: center;
+
+        margin: 0;
+        padding: 0.25rem;
     }
 }
